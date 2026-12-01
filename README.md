@@ -17,7 +17,7 @@ Most self-hosted uploaders force a tradeoff: either a barebones script that dump
 Harambe takes a different path:
 
 - **Full ownership, zero third-party tracking** — Self-hosted media, self-hosted CAPTCHAs, local SQLite + Redis storage, and no external trackers or cloud lock-in.
-- **Rich native playback & interaction** — Custom video player, Web Audio effects, syntax-highlighted code, Ruffle Flash emulation, browsable archives, instant previews, and live reactions out of the box.
+- **Rich native playback & interaction** — Custom video player, Web Audio effects, syntax-highlighted code, Ruffle Flash emulation, browsable archives, instant previews, and classic icon & text reactions out of the box.
 - **Built like serious software** — Strictly type-checked, thoroughly tested, hot-reloadable, and thoughtfully organized so it is easy to operate, audit, and customize for years to come.
 
 ---
@@ -53,9 +53,9 @@ To keep browsing snappy, Harambe automatically generates lightweight **samples**
 
 Clicking any sample opens a floating preview you can step through with your keyboard before ever opening the full post.
 
-### Reactions & Live Updates
+### Reactions
 
-Visitors with permission can react to posts using a catalog of **over 1,000 classic animated reaction icons** or full text messages. Post pages refresh quietly in the background so new reactions appear automatically without reloading, and both authors and administrators can edit or delete reactions at any time.
+Visitors with permission can react to posts using a catalog of **over 1,000 classic animated reaction icons** (with instant filtering and keyboard navigation in the picker) or full text messages. Both authors and administrators can edit or delete reactions at any time.
 
 ### Magic Conversions & In-Browser Media Commands
 
@@ -74,7 +74,7 @@ Once published, embedded media includes a `Cmd` toolbar for real-time in-browser
 
 ### Themes & Personalization
 
-Harambe ships with **14 built-in light and dark themes** defined as simple TOML color palettes—making it trivial to add custom branded themes of your own. New visitors are greeted with an interactive onboarding guide and theme gallery where they can filter by tone, preview themes live across the entire interface, and save their preferred theme, font family, and font size per device.
+Harambe ships with **18 built-in light and dark themes** defined as simple TOML color palettes—making it trivial to add custom branded themes of your own. New visitors are greeted with an interactive onboarding guide and theme gallery where they can filter by tone, preview themes live across the entire interface, and save their preferred theme, font family, and font size per device.
 
 ---
 
